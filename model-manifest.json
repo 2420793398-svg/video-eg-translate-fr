@@ -1,0 +1,16 @@
+{
+  "runtime": "VoiceStudio local API at http://127.0.0.1:3900",
+  "device": "CPU-only supported; set VoiceStudio compute device to cpu",
+  "required_models": [
+    {"task":"TTS（当前配音）","repo":"Serveurperso/OmniVoice-GGUF","size":"约0.61 GB","required":true},
+    {"task":"英文转写（推荐质量）","repo":"deepdml/faster-whisper-large-v3-turbo-ct2","size":"约3.02 GB","required":true},
+    {"task":"英文转写（CPU省内存备选）","repo":"Systran/faster-whisper-small","size":"约0.91 GB","required":false},
+    {"task":"人声/背景分离","repo":"adefossez/HTDemucs","size":"约0.08 GB","required":true},
+    {"task":"说话人分段","repo":"pyannote/segmentation-3.0","size":"约0.01 GB","required":true},
+    {"task":"说话人识别","repo":"pyannote/speaker-diarization-3.1","size":"约0.02 GB","required":true},
+    {"task":"说话人嵌入","repo":"pyannote/wespeaker-voxceleb-resnet34-LM","size":"约0.03 GB","required":true},
+    {"task":"OmniVoice tokenizer","repo":"eustlb/higgs-audio-v2-tokenizer","size":"约0.75 GB","required":true},
+    {"task":"翻译初稿（Argos en→fr）","repo":"local Argos Translate package","size":"通常数十 MB","required":true}
+  ],
+  "cache_root": "%LOCALAPPDATA%\\OmniVoice\\hf_cache"
+}

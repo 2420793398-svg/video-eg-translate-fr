@@ -1,0 +1,9 @@
+data/state/
+data/output/
+data/translated/
+data/profiles/
+*.mp4
+*.wav
+*.srt
+*.log
+*.lnk
